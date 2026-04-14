@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|c:\\users\\kaina.mssebastiao\\source\\repos\\pokemon\\pokemon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|c:\\users\\kaina.mssebastiao\\source\\repos\\pokemon\\pokemon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|c:\\users\\kaina.mssebastiao\\source\\repos\\pokemon\\pokemon\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\pokemon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|c:\\users\\kaina.mssebastiao\\source\\repos\\pokemon\\pokemon\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53326A00-F380-4CD3-AEAE-58A12DDDE4C1}|Pokemon\\Pokemon.csproj|solutionrelative:pokemon\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.Designer.cs",
+              "RelativeToolTip": "Pokemon\\Form1.Designer.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAqwIsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:19:41.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pokemon.cs",
+              "DocumentMoniker": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Pokemon.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Pokemon.cs",
+              "ToolTip": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Pokemon.cs",
+              "RelativeToolTip": "Pokemon\\Pokemon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:39:42.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Form1.cs",
+              "ToolTip": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.cs",
+              "RelativeToolTip": "Pokemon\\Form1.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T20:14:33.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.cs",
+              "RelativeDocumentMoniker": "Pokemon\\Form1.cs",
+              "ToolTip": "C:\\Users\\kaina.mssebastiao\\source\\repos\\Pokemon\\Pokemon\\Form1.cs [Projeto]",
+              "RelativeToolTip": "Pokemon\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T20:04:21.469Z",
+              "EditorCaption": " [Projeto]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

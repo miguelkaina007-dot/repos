@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ViaCEP", "ViaCEP\ViaCEP.csproj", "{F3B3B81F-2CD3-4B3B-BECF-ED576DEBAB31}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3B3B81F-2CD3-4B3B-BECF-ED576DEBAB31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3B3B81F-2CD3-4B3B-BECF-ED576DEBAB31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3B3B81F-2CD3-4B3B-BECF-ED576DEBAB31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3B3B81F-2CD3-4B3B-BECF-ED576DEBAB31}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C8B4288-0110-4CCD-8039-7A0105BFACB8}
+	EndGlobalSection
+EndGlobal
